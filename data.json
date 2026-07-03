@@ -1281,26 +1281,37 @@
   },
   "setlists": {
     "setlist-1": [
-      "Drunken Lullabies - Flogging Molly",
-      "Cumbersome - Seven Mary Three",
-      "Would? - Alice in chains",
-      "Creep - Radiohead",
-      "Santeria - Sublime",
-      "Lydia - Highly Suspect",
-      "Bullet with Butterfly - TSP",
-      "Bleed America - JimmyEW"
+      "All my life - Foo fighters",
+      "What If - Creed",
+      "Bleed America - JimmyEW",
+      "Tennessee Whiskey - Chris Stapleton",
+      "GEL - Collective soul",
+      "S.O.S. - Glorious Sons",
+      "Even Flow - Pearl Jam"
     ],
-    "setlist-2": [],
+    "setlist-2": [
+      "Good Times Bad - Led Zeppelin",
+      "Cumbersome - Seven Mary Three",
+      "Breed - Nirvana",
+      "Meant to live  - Switchfoot",
+      "Ruby Soho - Rancid",
+      "Drunken Lullabies - Flogging Molly",
+      "La Grange - ZZ Top",
+      "Stone cold Crazy - Metallica/queen",
+      "Schism - Tool",
+      "supermans dead - our lady peace",
+      "Come Down - Bush",
+      "Hemorrhage - Fuel",
+      "Them Bones - Alice in chains",
+      "Creep - Radiohead",
+      "Devils Bleedin Crown - Volbeat"
+    ],
     "setlist-3": [
       "Inside Out - Eve 6",
-      "All my life - Foo fighters",
       "Lump - The Presidents USA",
-      "What If - Creed",
       "Cherub Rock - Smashing Pumpkins",
-      "Stone cold Crazy - Metallica/queen",
       "War Pigs - Black Sabbath",
-      "I Alone - Live",
-      "supermans dead - our lady peace"
+      "I Alone - Live"
     ]
   },
   "songIcons": {
