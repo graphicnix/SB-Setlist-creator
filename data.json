@@ -1282,15 +1282,16 @@
   "setlists": {
     "setlist-1": [
       "All my life - Foo fighters",
-      "Blister in the Sun - Violent Femmes",
-      "Would? - Alice in chains",
-      "Bullet with Butterfly - TSP",
-      "Black hole sun - Soundgarden",
-      "Even Flow - Pearl Jam",
-      "Possum Kingdom - Toadies",
-      "46 & 2 - Tool",
       "Little sister - Queens of the stone age",
-      "Dr Feelgood - Motley Crue"
+      "Smooth criminal  - Alien ant farm",
+      "Plush - STP",
+      "Possum Kingdom - Toadies",
+      "Black hole sun - Soundgarden",
+      "I Alone - Live",
+      "Cherub Rock - Smashing Pumpkins",
+      "Bullet with Butterfly - TSP",
+      "Would? - Alice in chains",
+      "Interstate Love Song - STP"
     ],
     "setlist-2": [
       "Pride and Joy - Stevie Ray Vaughan",
@@ -1763,6 +1764,19 @@
       "Everlong - Foo Fighters",
       "Cherub Rock - Smashing Pumpkins",
       "Plush - STP",
+      "Interstate Love Song - STP"
+    ],
+    "Lptake1": [
+      "All my life - Foo fighters",
+      "Little sister - Queens of the stone age",
+      "Smooth criminal  - Alien ant farm",
+      "Plush - STP",
+      "Possum Kingdom - Toadies",
+      "Black hole sun - Soundgarden",
+      "I Alone - Live",
+      "Cherub Rock - Smashing Pumpkins",
+      "Bullet with Butterfly - TSP",
+      "Would? - Alice in chains",
       "Interstate Love Song - STP"
     ]
   }
