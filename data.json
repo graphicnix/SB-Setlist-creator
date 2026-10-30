@@ -1281,41 +1281,19 @@
   },
   "setlists": {
     "setlist-1": [
-      "All my life - Foo fighters",
-      "Little sister - Queens of the stone age",
-      "Smooth criminal  - Alien ant farm",
-      "Plush - STP",
-      "Possum Kingdom - Toadies",
-      "Black hole sun - Soundgarden",
-      "Even Flow - Pearl Jam",
-      "I Alone - Live",
-      "Cherub Rock - Smashing Pumpkins",
-      "Bullet with Butterfly - TSP",
-      "Interstate Love Song - STP",
-      "Would? - Alice in chains"
+      "All my life - Foo fighters"
     ],
     "setlist-2": [
-      "Ruby Soho - Rancid",
-      "Hash Pipe - Weezer",
-      "Santeria - Sublime",
-      "Santa Monica - Everclear",
-      "Blister in the Sun - Violent Femmes",
-      "46 & 2 - Tool",
-      "Everlong - Foo Fighters",
-      "Come Together - The Beatles",
-      "Pride and Joy - Stevie Ray Vaughan",
-      "Creep - Radiohead",
-      "Dr Feelgood - Motley Crue"
+      "Cherub Rock - Smashing Pumpkins",
+      "Tripping on a Hole - STP",
+      "Beautiful Disaster - 311",
+      "Cumbersome - Seven Mary Three",
+      "Breed - Nirvana",
+      "Before I Forget - Slipknot",
+      "Come Down - Bush",
+      "Lola Montez - Volbeat"
     ],
-    "setlist-3": [
-      "Smooth criminal  - Alien ant farm",
-      "Dr Feelgood - Motley Crue",
-      "Little sister - Queens of the stone age",
-      "My curse - Kill switch engaged",
-      "Santa Monica - Everclear",
-      "Fell on Black Days - Soundgarden",
-      "Hash Pipe - Weezer"
-    ]
+    "setlist-3": []
   },
   "songIcons": {
     "Pride and Joy - Stevie Ray Vaughan": [
